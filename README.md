@@ -30,7 +30,7 @@ I'm a Management Information Systems graduate student at the University of Illin
 </td>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/antamkha-nguyen/Sale-Analytics-Entertainment-Merch">Entertainment Merchandise Sales Analytics</a></h3>
-<p>Transactional sales analytics pipeline that transforms merchandise store data into business intelligence solutions for sales performance.</p>
+<p>Transactional analytics pipeline that transforms merchandise store data into a business intelligence solution for sales performance.</p>
 <img alt="R" src="https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white"> <img alt="SQL" src="https://img.shields.io/badge/SQL-4479A1?style=flat-square"> <img alt="DuckDB" src="https://img.shields.io/badge/DuckDB-FFF000?style=flat-square"> <img alt="Power BI" src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square">
 </td>
 </tr>
