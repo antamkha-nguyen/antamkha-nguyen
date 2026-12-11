@@ -25,12 +25,12 @@ I'm a Management Information Systems graduate student at the University of Illin
 <tr>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/antamkha-nguyen/CROM-Project">Chicago Restaurant Operations Monitor</a></h3>
-<p>Analytics project using Chicago restaurant inspection data to monitor food safety risks through reproducible data processing and interactive dashboards.</p>
+<p> an ELT project using Chicago restaurant inspection data to monitor food safety risks through reproducible data processing and interactive dashboards.</p>
 <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"> <img alt="Snowflake" src="https://img.shields.io/badge/Snowflake-29B5E8?style=flat-square"> <img alt="SQL" src="https://img.shields.io/badge/SQL-4479A1?style=flat-square"> <img alt="Power BI" src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square">
 </td>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/antamkha-nguyen/Sale-Analytics-Entertainment-Merch">Entertainment Merchandise Sales Analytics</a></h3>
-<p>Transactional sales analytics pipeline that transforms merchandise store data into business intelligence for sales performance analysis.</p>
+<p>Transactional sales analytics pipeline that transforms merchandise store data into business intelligence solutions for sales performance.</p>
 <img alt="R" src="https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white"> <img alt="SQL" src="https://img.shields.io/badge/SQL-4479A1?style=flat-square"> <img alt="DuckDB" src="https://img.shields.io/badge/DuckDB-FFF000?style=flat-square"> <img alt="Power BI" src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square">
 </td>
 </tr>
